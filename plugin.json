@@ -17,7 +17,7 @@
       "interface": {
         "displayName": "Artec",
         "shortDescription": "Brand deals, scripts and edits",
-        "longDescription": "Artec helps short-form creators make better videos and land brand deals. Search the brand deals open on Artec and its partner apps in your own words (platform, niche, pay, faceless, product included and more), read a deal's full brief and how to apply, and see real brand videos that are performing by format, niche and platform. With your Artec credits, score a TikTok or Instagram video with the Artec Analyzer and get fixes for its hook, retention and call to action, and write scripts from a deal's brief straight into your Idea Bank, ready to film in the Artec app. It can also read your video drafts and what's said in them, change their texts, captions, overlays, sounds and cut, and make the finished video. Every change is a saved version you can undo, and it shows in the editor when you have the draft open. It can also see and organize your projects, saved inspiration and tasks: make and update projects, keep files and scripts in them, save videos to learn from, and add or complete your own tasks. If you allow it, it can see your profile, connected accounts and analytics, so its advice fits you. Results show as Artec's own cards in the chat: deals with their pictures and pay, example videos that play, your analysis and your script. Artec only reads and changes your own Artec account: it never applies to deals, messages brands, posts or deletes for you, and brands choose who they work with. Artec's tools work with an Artec Creator or Pro plan, or a trial of one.",
+        "longDescription": "Artec helps short-form creators make better videos and land brand deals. Search the brand deals open on Artec and its partner apps in your own words (platform, niche, pay, faceless, product included and more), read a deal's full brief and how to apply, and see real brand videos that are performing by format, niche and platform. With your Artec credits, score a TikTok or Instagram video with the Artec Analyzer and get fixes for its hook, retention and call to action, and write scripts from a deal's brief straight into your Idea Bank, ready to film in the Artec app. It can also read your video drafts and what's said in them, change their texts, captions, overlays, sounds and cut, and make the finished video. Every change is a saved version you can undo, and it shows in the editor when you have the draft open. It can also see and organize your projects, saved inspiration and tasks: make and update projects, keep files and scripts in them, save videos to learn from, and add or complete your own tasks. If you allow it, it can see your profile, connected accounts and analytics, so its advice fits you. Results show as Artec's own cards in the chat: deals with their pictures and pay, example videos that play, your analysis and your script. Artec only reads and changes your own Artec account: it never applies to deals, messages brands, posts or deletes for you, and brands choose who they work with.",
         "developerName": "Artec",
         "category": "Creativity",
         "capabilities": [
@@ -49,8 +49,7 @@
         "composerIcon": "./assets/icon.png",
         "composerIconDark": "./assets/icon-dark.png",
         "logo": "./assets/logo.png",
-        "logoDark": "./assets/logo-dark.png",
-        "screenshots": ["./assets/screenshot-examples.png"]
+        "logoDark": "./assets/logo-dark.png"
       },
       "review": {
         "test_cases": {
@@ -106,7 +105,7 @@
       },
       "publication": {
         "countries": ["US"],
-        "release_notes": "First release, for Artec Creator and Pro plans and trials: search brand deals and read their briefs, find example videos, analyze videos and write scripts with Artec credits, read and edit video drafts and make the finished video. See and organize projects, saved inspiration and tasks. Results show as Artec's cards in the chat."
+        "release_notes": "First release: search brand deals and read their briefs, find example videos, analyze videos and write scripts with Artec credits, read and edit video drafts and make the finished video. See and organize projects, saved inspiration and tasks. Results show as Artec's cards in the chat."
       }
     }
   }
