@@ -1,0 +1,15 @@
+{
+  "name": "artec",
+  "description": "Artec for Claude Code: work on your Artec video drafts, brand deals and scripts with Claude.",
+  "owner": {
+    "name": "Artec",
+    "email": "support@artec.app"
+  },
+  "plugins": [
+    {
+      "name": "artec",
+      "source": "./",
+      "description": "Find brand deals, analyze and script your videos, and edit your Artec video drafts."
+    }
+  ]
+}

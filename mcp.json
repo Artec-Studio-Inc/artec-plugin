@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "artec": {
+      "type": "streamable-http",
+      "url": "https://api.artec.app/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": { "mode": "dcr" },
+            "defaultScopes": ["creator:read", "creator:create", "creator:edit", "creator:organize", "creator:profile"]
+          }
+        }
+      }
+    }
+  }
+}

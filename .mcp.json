@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "artec": { "type": "http", "url": "https://api.artec.app/mcp" }
+  }
+}

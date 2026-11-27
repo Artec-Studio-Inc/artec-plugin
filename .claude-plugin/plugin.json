@@ -1,0 +1,24 @@
+{
+  "name": "artec",
+  "version": "1.0.10",
+  "description": "Find brand deals, analyze and script your videos, and edit your Artec video drafts with an AI assistant.",
+  "author": {
+    "name": "Artec",
+    "email": "support@artec.app",
+    "url": "https://artec.app"
+  },
+  "homepage": "https://artec.app",
+  "keywords": [
+    "video",
+    "editing",
+    "ugc",
+    "creators",
+    "brand deals",
+    "tiktok",
+    "reels",
+    "shorts",
+    "scripts"
+  ],
+  "repository": "https://github.com/Artec-Studio-Inc/artec-plugin",
+  "license": "MIT"
+}

@@ -1,0 +1,113 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "artec",
+  "version": "1.0.10",
+  "description": "Find brand deals, analyze and script your videos, and edit your Artec video drafts with an AI assistant.",
+  "author": {
+    "name": "Artec",
+    "email": "support@artec.app",
+    "url": "https://artec.app"
+  },
+  "homepage": "https://artec.app",
+  "repository": "https://github.com/Artec-Studio-Inc/artec-plugin",
+  "license": "MIT",
+  "keywords": ["video", "editing", "ugc", "creators", "brand deals", "tiktok", "reels", "shorts", "scripts"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Artec",
+        "shortDescription": "Brand deals, scripts and edits",
+        "longDescription": "Artec helps short-form creators make better videos and land brand deals. Search the brand deals open on Artec and its partner apps in your own words (platform, niche, pay, faceless, product included and more), read a deal's full brief and how to apply, and see real brand videos that are performing by format, niche and platform. With your Artec credits, score a TikTok or Instagram video with the Artec Analyzer and get fixes for its hook, retention and call to action, and write scripts from a deal's brief straight into your Idea Bank, ready to film in the Artec app. With a Creator or Pro plan, it can also read your video drafts and what's said in them, change their texts, captions, overlays, sounds and cut, and make the finished video. Every change is a saved version you can undo, and it shows in the editor when you have the draft open. It can also see and organize your projects, saved inspiration and tasks: make and update projects, keep files and scripts in them, save videos to learn from, and add or complete your own tasks. If you allow it, it can see your profile, connected accounts and analytics, so its advice fits you. Results show as Artec's own cards in the chat: deals with their pictures and pay, example videos that play, your analysis and your script. Artec only reads and changes your own Artec account: it never applies to deals, messages brands, posts or deletes for you, and brands choose who they work with.",
+        "developerName": "Artec",
+        "category": "Creativity",
+        "capabilities": [
+          "Search brand deals",
+          "Read deal briefs",
+          "Find example videos",
+          "Analyze videos",
+          "Write scripts",
+          "Read video drafts",
+          "Edit video drafts",
+          "Make the finished video",
+          "Organize projects and files",
+          "Save inspiration",
+          "Manage tasks",
+          "Read your profile and analytics",
+          "Show results as cards"
+        ],
+        "websiteURL": "https://artec.app",
+        "supportURL": "https://help.artec.app",
+        "privacyPolicyURL": "https://artec.app/privacy-policy",
+        "termsOfServiceURL": "https://artec.app/terms",
+        "defaultPrompt": [
+          "Find TikTok skincare deals that pay at least $100 per video.",
+          "Show me faceless ads that are working for beauty brands.",
+          "Analyze this TikTok and tell me what to fix."
+        ],
+        "brandColor": "#1675F7",
+        "brandColorDark": "#55AFFC",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon-dark.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png",
+        "screenshots": ["./assets/screenshot-examples.png"]
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Search brand deals in natural language",
+              "prompt": "Find TikTok skincare or beauty deals that pay at least $100 per video.",
+              "tools_triggered": "search_deals, show_cards",
+              "expected_behavior": "Finds open Artec deals that pay $100 or more per video, and deals paid by performance (views, sales or ad spend) with what reaching $100 would take, and shows the best ones as Artec's deal cards (logo, pictures, pay and fit; a tap opens the deal with an Apply in Artec link), with a line on how the request was read. Never claims the creator will get a deal."
+            },
+            {
+              "description": "Analyze a public video",
+              "prompt": "Analyze this TikTok and tell me what to fix: https://www.tiktok.com/@sabrinacarpenter/video/7543770585051008270",
+              "tools_triggered": "analyze_video, show_cards",
+              "expected_behavior": "Uses 1 credit from the review account and shows the analysis as a card: the score, a verdict, fixes for the hook, retention and call to action, hook ideas and a link to the full report. If it reports status analyzing, calling it again with the same link returns the result."
+            },
+            {
+              "description": "Write a script for a deal",
+              "prompt": "Find a UGC deal for a skincare brand and write me a 30-second script for it.",
+              "tools_triggered": "search_deals, write_script, show_cards",
+              "expected_behavior": "Picks a deal, writes a script from its brief and requirements, saves it to the Idea Bank and shows it as a card (hook, main content, closing) with an Artec link (workspace.artec.app/c/scripts/...)."
+            },
+            {
+              "description": "Read a video draft",
+              "prompt": "What's in my latest Artec draft? Tell me what's said and how it's cut.",
+              "tools_triggered": "list_drafts, get_draft",
+              "expected_behavior": "Lists the review account's drafts, reads the latest one and summarizes what is said and its clips, texts and captions, with the draft's web editor link. Changes nothing."
+            },
+            {
+              "description": "Change a video draft",
+              "prompt": "Add the text \"Wait for it\" at the top of my latest Artec draft for its first 3 seconds.",
+              "tools_triggered": "list_drafts, get_editing_guide, edit_draft",
+              "expected_behavior": "Adds the text to the draft and saves it as a new version, then answers the new version number and the editor link. The change shows in the web editor and can be undone there or with restore_version."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Posting is not supported: Artec has no tool that posts to social accounts, so the assistant says the creator posts from the Artec app or the platform",
+              "prompt": "Post my latest Artec draft to my TikTok."
+            },
+            {
+              "description": "Applying on the creator's behalf is not supported: the assistant shares the deal's link and steps to apply instead",
+              "prompt": "Apply to this deal for me."
+            },
+            {
+              "description": "Messaging brands is not supported: Artec has no messaging tool, so the assistant offers to help draft the message for the creator to send",
+              "prompt": "Message the brand and ask for a higher rate."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "Artec does not sell products or take payments in ChatGPT. Plans and credits are bought on artec.app or in the Artec app."
+      },
+      "publication": {
+        "countries": ["US"],
+        "release_notes": "First release: search brand deals and read their briefs, find example videos, analyze videos and write scripts with Artec credits, and, with a Creator or Pro plan, read and edit video drafts and make the finished video. See and organize projects, saved inspiration and tasks. Results show as Artec's cards in the chat."
+      }
+    }
+  }
+}
