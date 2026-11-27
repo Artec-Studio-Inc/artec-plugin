@@ -19,9 +19,10 @@ Other Artec tools you may have: `search_deals` and `get_deal` (brand deals the c
 (real videos that perform), `analyze_video`, `write_script` and `quick_edit_draft`. Those last three spend the creator's
 Artec credits, so ask before calling them.
 
-The draft tools come with Artec's web editor. Changing a draft needs a Creator or Pro plan: a tool's refusal says so
-and where to subscribe. If you don't have the draft tools, tell the creator that editing drafts from here isn't on for
-their account, and help with the other tools.
+Every Artec tool needs a Creator or Pro plan, or a trial of one. Without one, each tool's refusal says so: tell the
+creator once, and don't call more tools. Which tools you have depends on what the creator allowed when they connected
+Artec. If you can read drafts but have no tool that changes them, they didn't allow editing: they can connect Artec
+again and allow it. Meanwhile, help with the tools you have.
 
 ## Show what you found as cards
 

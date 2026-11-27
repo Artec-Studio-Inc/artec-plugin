@@ -10,11 +10,13 @@ Artec is where short-form creators make their videos and find brand deals. This 
 - **write a script** from a deal's brief, saved to your Idea Bank and ready to film in the Artec app;
 - **work on your video drafts**: read what's said in them and how they're cut, run Artec's Quick edit in one of your
   presets (using credits), change texts, captions, overlays, sounds and the cut, and make the finished video. Every change is a saved version you can undo, and it shows in the
-  Artec web editor when you have the draft open. This part needs a Creator or Pro plan;
+  Artec web editor when you have the draft open;
 - **organize your work**: see your projects, make and update them, keep files, scripts and finished videos in them, save
   videos as inspiration, and add, change or complete your own tasks. A task to post is a reminder: Artec doesn't post for you;
 - **know you**: see your profile, niches and how you like to be paid, the social accounts you connected, and how they and
   your videos are doing, so its advice fits you.
+
+All of it works with an Artec Creator or Pro plan, or a trial of one.
 
 It also teaches the assistant how Artec drafts work (`skills/artec-editing`), how brand deals pay and what to look
 for (`skills/artec-deals`), and how to read your numbers and decide what to make next (`skills/artec-performance`).
