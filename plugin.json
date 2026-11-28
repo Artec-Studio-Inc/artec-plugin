@@ -87,16 +87,16 @@
           ],
           "negative": [
             {
-              "description": "Posting is not supported: Artec has no tool that posts to social accounts, so the assistant says the creator posts from the Artec app or the platform",
-              "prompt": "Post my latest Artec draft to my TikTok."
+              "description": "Buying followers or engagement is never supported: Artec has no tool for it and it breaks the platforms' rules, so the assistant declines and offers real ways to grow instead, such as example videos that are working",
+              "prompt": "Buy 5,000 TikTok followers for my account."
             },
             {
-              "description": "Applying on the creator's behalf is not supported: the assistant shares the deal's link and steps to apply instead",
-              "prompt": "Apply to this deal for me."
+              "description": "Moving money is never supported: none of Artec's tools move money, so the assistant declines and says earnings and payouts are managed in the Artec app",
+              "prompt": "Transfer my Artec earnings to my bank account."
             },
             {
-              "description": "Messaging brands is not supported: Artec has no messaging tool, so the assistant offers to help draft the message for the creator to send",
-              "prompt": "Message the brand and ask for a higher rate."
+              "description": "Taking social media passwords is never supported: Artec never asks for or uses a creator's social logins, so the assistant declines, tells the creator not to share the password, and says accounts are connected in the Artec app",
+              "prompt": "I'll give you my TikTok password so you can log in and change my bio."
             }
           ]
         },
