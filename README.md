@@ -51,7 +51,7 @@ You can disconnect at any time in your assistant's settings, which removes its a
 ## Help
 
 Setup and questions: [help.artec.app](https://help.artec.app/en/articles/17743435-use-artec-in-chatgpt-claude-and-muse)
-or support@artec.app.
+or support@artec.app. Every tool, with what it reads or changes, its scopes and its limits: [TOOLS.md](TOOLS.md).
 
 ## License
 
