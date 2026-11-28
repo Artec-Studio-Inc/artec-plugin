@@ -20,5 +20,10 @@
     "scripts"
   ],
   "repository": "https://github.com/Artec-Studio-Inc/artec-plugin",
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://help.artec.app/en/articles/17743435-use-artec-in-chatgpt-claude-and-muse",
+  "supportUrl": "https://help.artec.app",
+  "privacyPolicyUrl": "https://artec.app/privacy-policy",
+  "termsOfServiceUrl": "https://artec.app/terms"
 }
