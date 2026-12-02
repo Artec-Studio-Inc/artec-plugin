@@ -41,7 +41,6 @@ read-only access.
   - `search_deals`: 300 deals
   - `get_deal`: 100 deals
   - `find_examples`: 150 example videos
-  - `create_draft`: 30 new drafts
   - `upload_to_project`: 50 new project files
   - `save_inspiration`: 100 saved videos
   - `export_draft`: 24 videos (exports and previews together)
