@@ -38,8 +38,8 @@ read-only access.
 
 - 120 requests a minute per account.
 - Per account per UTC day:
-  - `search_deals`: 300 deals
-  - `get_deal`: 100 deals
+  - `search_deals`: 300 different deals
+  - `get_deal`: 100 different deals
   - `find_examples`: 150 example videos
   - `upload_to_project`: 50 new project files
   - `save_inspiration`: 100 saved videos
